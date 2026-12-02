@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-11-30 18:17:22 UTC",
-  "total_opportunities": 10,
-  "new_this_cycle": 10,
+  "last_updated": "2026-12-02 01:07:17 UTC",
+  "total_opportunities": 8,
+  "new_this_cycle": 8,
   "tier_counts": {
-    "TIER_1_DIRECT_GRP": 9,
-    "TIER_2_EARLY_SIGNAL": 1,
+    "TIER_1_DIRECT_GRP": 8,
+    "TIER_2_EARLY_SIGNAL": 0,
     "TIER_3_ADJACENT": 0
   },
   "tenders": [
     {
-      "id": "Burundi_8388153337424032983",
+      "id": "Burundi_2879709399027226600",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -17,19 +17,19 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 265,
       "matched_terms": [
-        "sigfp",
-        "gestion des finances publiques",
-        "pafen",
         "système intégré de gestion des finances publiques",
+        "sigf",
+        "gestion des finances publiques",
         "gfp",
-        "sigf"
+        "pafen",
+        "sigfp"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-report-de-la-date-de-depot-des-offres-dans-le-cadre-du-marche-dacquisition-et-mise-en-place-dun-systeme-integre-de-gestion-des-finances-publiques-du-burundi-sigfp_bi-la-nouvelle-date-de/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Malawi_8744560053293578254",
+      "id": "Malawi_21535033732888899",
       "country": "Malawi",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance",
@@ -37,34 +37,17 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 175,
       "matched_terms": [
-        "fmis",
-        "tsa",
         "ministry of finance",
-        "ifmis"
+        "tsa",
+        "ifmis",
+        "fmis"
       ],
       "url": "https://www.finance.gov.mw/documents/uploads/2026-08/PFM%20%28Cash%20mgt_PPP_IFMIS%2C%20TSA%29%20Regulations%202023.pdf",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Namibia_798834078800809780",
-      "country": "Namibia",
-      "region": "Southern Africa",
-      "entity": "NAMFISA",
-      "title": "G/OIB/NAMFISA-001/2026-27 &#8211; PROCUREMENT OF A BUDGETING, PLANNING, PROCUREMENT PLANNING AND FINANCIAL REPORTING SOLUTION",
-      "tier": "TIER_1_DIRECT_GRP",
-      "score": 155,
-      "matched_terms": [
-        "financial reporting solution",
-        "budgeting, planning",
-        "namfisa"
-      ],
-      "url": "https://www.namfisa.com.na/download/g-oib-namfisa-001-2026-27-procurement-of-a-budgeting-planning-procurement-planning-and-financial-reporting-solution/",
-      "deadline": "11 November 2026",
-      "days_left": -20
-    },
-    {
-      "id": "Burundi_1683519778046114679",
+      "id": "Burundi_4931986516138543407",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -73,16 +56,16 @@
       "score": 115,
       "matched_terms": [
         "ministère des finances",
+        "pafen",
         "setic",
-        "cut",
-        "pafen"
+        "cut"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-manifestation-dinteret-pour-le-recrutement-dun-cabinet-charge-dassurer-la-formation-des-techniciens-du-ministere-des-finances-du-budget-et-de-leconomie-numerique-mfben-du-secretari/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Burundi_3398457341958113338",
+      "id": "Burundi_7215135777414402239",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -91,15 +74,15 @@
       "score": 105,
       "matched_terms": [
         "gfp",
-        "gestion des finances publiques",
-        "pafen"
+        "pafen",
+        "gestion des finances publiques"
       ],
       "url": "https://pafen.gov.bi/download/tdrs-recrutement-dun-consultant-charge-de-la-realisation-du-chiffrage-costing-de-la-strategie-des-reformes-de-gestion-des-finances-publiques-srgfp/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Namibia_4777781729221724290",
+      "id": "Namibia_7084977363936550663",
       "country": "Namibia",
       "region": "Southern Africa",
       "entity": "NAMFISA",
@@ -107,16 +90,16 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 100,
       "matched_terms": [
-        "per (PEFA/action plans)",
+        "performance management solution",
         "namfisa",
-        "performance management solution"
+        "per (PEFA/action plans)"
       ],
       "url": "https://www.namfisa.com.na/download/g-oib-namfisa-002-2026-27-procurement-of-an-enterprise-strategy-and-performance-management-solution/",
       "deadline": "11 November 2026",
-      "days_left": -20
+      "days_left": -22
     },
     {
-      "id": "Burundi_5393057145522386629",
+      "id": "Burundi_1111549353156933237",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -124,15 +107,15 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 85,
       "matched_terms": [
-        "e-gp",
-        "pafen"
+        "pafen",
+        "e-gp"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-manifestation-dinteret-pour-le-recrutement-dun-cabinet-charge-de-lelaboration-et-de-la-mise-en-oeuvre-de-la-strategie-de-gestion-du-changement-et-de-communication-da/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Comoros_2305761337790313468",
+      "id": "Comoros_4124633103700448447",
       "country": "Comoros",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance / BidDetail",
@@ -140,15 +123,15 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 85,
       "matched_terms": [
-        "cut",
-        "ministry of finance"
+        "ministry of finance",
+        "cut"
       ],
       "url": "https://www.biddetail.com/latest-tenders/120675995$07f7502f-4e05-4c05-b78b-e911912d0677",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Namibia_9095726457631133273",
+      "id": "Namibia_5699495389356977067",
       "country": "Namibia",
       "region": "Southern Africa",
       "entity": "NAMFISA",
@@ -161,23 +144,7 @@
       ],
       "url": "https://www.namfisa.com.na/download/g-oib-namfisa-003-2026-27-procurement-of-human-resources-administration-and-learning-management-solutions-two-lot-procurement/",
       "deadline": "11 November 2026",
-      "days_left": -20
-    },
-    {
-      "id": "Comoros_1184086596974523032",
-      "country": "Comoros",
-      "region": "Eastern Africa",
-      "entity": "Ministry of Finance / BidDetail",
-      "title": "Tenders are invited for Recruitment Of A Firm In Charge Of Performance Audit Environmental And Social Phases Iii And Iv Of The Programme",
-      "tier": "TIER_2_EARLY_SIGNAL",
-      "score": 30,
-      "matched_terms": [
-        "per (PEFA/action plans)",
-        "ministry of finance"
-      ],
-      "url": "https://www.biddetail.com/latest-tenders/120087671$c80b2f24-5f13-48d2-84bf-05851c679f44",
-      "deadline": "Active Tender",
-      "days_left": null
+      "days_left": -22
     }
   ]
 }
