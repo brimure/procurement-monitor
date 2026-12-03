@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-02 01:07:17 UTC",
-  "total_opportunities": 8,
-  "new_this_cycle": 8,
+  "last_updated": "2026-12-03 06:10:43 UTC",
+  "total_opportunities": 6,
+  "new_this_cycle": 6,
   "tier_counts": {
-    "TIER_1_DIRECT_GRP": 8,
+    "TIER_1_DIRECT_GRP": 6,
     "TIER_2_EARLY_SIGNAL": 0,
     "TIER_3_ADJACENT": 0
   },
   "tenders": [
     {
-      "id": "Burundi_2879709399027226600",
+      "id": "Burundi_3796549767034886253",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -17,19 +17,19 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 265,
       "matched_terms": [
-        "système intégré de gestion des finances publiques",
-        "sigf",
-        "gestion des finances publiques",
         "gfp",
+        "système intégré de gestion des finances publiques",
+        "gestion des finances publiques",
+        "sigfp",
         "pafen",
-        "sigfp"
+        "sigf"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-report-de-la-date-de-depot-des-offres-dans-le-cadre-du-marche-dacquisition-et-mise-en-place-dun-systeme-integre-de-gestion-des-finances-publiques-du-burundi-sigfp_bi-la-nouvelle-date-de/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Malawi_21535033732888899",
+      "id": "Malawi_4723555252708178787",
       "country": "Malawi",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance",
@@ -37,9 +37,9 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 175,
       "matched_terms": [
-        "ministry of finance",
-        "tsa",
         "ifmis",
+        "tsa",
+        "ministry of finance",
         "fmis"
       ],
       "url": "https://www.finance.gov.mw/documents/uploads/2026-08/PFM%20%28Cash%20mgt_PPP_IFMIS%2C%20TSA%29%20Regulations%202023.pdf",
@@ -47,7 +47,7 @@
       "days_left": null
     },
     {
-      "id": "Burundi_4931986516138543407",
+      "id": "Burundi_1302915901257617490",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -55,8 +55,8 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 115,
       "matched_terms": [
-        "ministère des finances",
         "pafen",
+        "ministère des finances",
         "setic",
         "cut"
       ],
@@ -65,7 +65,7 @@
       "days_left": null
     },
     {
-      "id": "Burundi_7215135777414402239",
+      "id": "Burundi_831571448725845108",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -73,33 +73,16 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 105,
       "matched_terms": [
+        "gestion des finances publiques",
         "gfp",
-        "pafen",
-        "gestion des finances publiques"
+        "pafen"
       ],
       "url": "https://pafen.gov.bi/download/tdrs-recrutement-dun-consultant-charge-de-la-realisation-du-chiffrage-costing-de-la-strategie-des-reformes-de-gestion-des-finances-publiques-srgfp/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Namibia_7084977363936550663",
-      "country": "Namibia",
-      "region": "Southern Africa",
-      "entity": "NAMFISA",
-      "title": "G/OIB/NAMFISA-002/2026-27 &#8211; PROCUREMENT OF AN ENTERPRISE STRATEGY AND PERFORMANCE MANAGEMENT SOLUTION",
-      "tier": "TIER_1_DIRECT_GRP",
-      "score": 100,
-      "matched_terms": [
-        "performance management solution",
-        "namfisa",
-        "per (PEFA/action plans)"
-      ],
-      "url": "https://www.namfisa.com.na/download/g-oib-namfisa-002-2026-27-procurement-of-an-enterprise-strategy-and-performance-management-solution/",
-      "deadline": "11 November 2026",
-      "days_left": -22
-    },
-    {
-      "id": "Burundi_1111549353156933237",
+      "id": "Burundi_3044851432348205207",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -115,7 +98,7 @@
       "days_left": null
     },
     {
-      "id": "Comoros_4124633103700448447",
+      "id": "Comoros_4071257893407109576",
       "country": "Comoros",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance / BidDetail",
@@ -129,22 +112,6 @@
       "url": "https://www.biddetail.com/latest-tenders/120675995$07f7502f-4e05-4c05-b78b-e911912d0677",
       "deadline": "Active Tender",
       "days_left": null
-    },
-    {
-      "id": "Namibia_5699495389356977067",
-      "country": "Namibia",
-      "region": "Southern Africa",
-      "entity": "NAMFISA",
-      "title": "G/OIB/NAMFISA-003/2026-27 &#8211; PROCUREMENT OF HUMAN RESOURCES ADMINISTRATION AND LEARNING MANAGEMENT SOLUTIONS TWO LOT PROCUREMENT",
-      "tier": "TIER_1_DIRECT_GRP",
-      "score": 85,
-      "matched_terms": [
-        "human resources administration",
-        "namfisa"
-      ],
-      "url": "https://www.namfisa.com.na/download/g-oib-namfisa-003-2026-27-procurement-of-human-resources-administration-and-learning-management-solutions-two-lot-procurement/",
-      "deadline": "11 November 2026",
-      "days_left": -22
     }
   ]
 }
