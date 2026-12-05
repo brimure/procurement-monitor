@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 14:18:18 UTC",
+  "last_updated": "2026-12-05 15:11:42 UTC",
   "total_opportunities": 2,
   "new_this_cycle": 2,
   "tier_counts": {
@@ -9,7 +9,7 @@
   },
   "tenders": [
     {
-      "id": "Malawi_1502727850321420109",
+      "id": "Malawi_728606712005511307",
       "country": "Malawi",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance",
@@ -17,9 +17,9 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 175,
       "matched_terms": [
-        "fmis",
         "ifmis",
         "ministry of finance",
+        "fmis",
         "tsa"
       ],
       "url": "https://www.finance.gov.mw/documents/uploads/2026-08/PFM%20%28Cash%20mgt_PPP_IFMIS%2C%20TSA%29%20Regulations%202023.pdf",
@@ -27,7 +27,7 @@
       "days_left": null
     },
     {
-      "id": "Comoros_5210279701621665472",
+      "id": "Comoros_6253955979548520164",
       "country": "Comoros",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance / BidDetail",
@@ -35,8 +35,8 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 85,
       "matched_terms": [
-        "ministry of finance",
-        "cut"
+        "cut",
+        "ministry of finance"
       ],
       "url": "https://www.biddetail.com/latest-tenders/120675995$07f7502f-4e05-4c05-b78b-e911912d0677",
       "deadline": "Active Tender",
