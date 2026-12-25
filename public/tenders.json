@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 13:13:00 UTC",
+  "last_updated": "2026-12-25 13:02:02 UTC",
   "total_opportunities": 5,
   "new_this_cycle": 5,
   "tier_counts": {
@@ -9,7 +9,7 @@
   },
   "tenders": [
     {
-      "id": "Burundi_3013753507047149912",
+      "id": "Burundi_8515878322860256059",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -17,10 +17,10 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 265,
       "matched_terms": [
+        "sigfp",
         "sigf",
         "gestion des finances publiques",
         "pafen",
-        "sigfp",
         "gfp",
         "système intégré de gestion des finances publiques"
       ],
@@ -29,7 +29,7 @@
       "days_left": null
     },
     {
-      "id": "Malawi_5729233127548123569",
+      "id": "Malawi_2005406012635373786",
       "country": "Malawi",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance",
@@ -37,17 +37,17 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 175,
       "matched_terms": [
-        "tsa",
         "ministry of finance",
         "fmis",
-        "ifmis"
+        "ifmis",
+        "tsa"
       ],
       "url": "https://www.finance.gov.mw/documents/uploads/2026-08/PFM%20%28Cash%20mgt_PPP_IFMIS%2C%20TSA%29%20Regulations%202023.pdf",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Burundi_1471137313289404974",
+      "id": "Burundi_1214403199039585089",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -55,17 +55,17 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 115,
       "matched_terms": [
+        "ministère des finances",
         "pafen",
-        "setic",
         "cut",
-        "ministère des finances"
+        "setic"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-manifestation-dinteret-pour-le-recrutement-dun-cabinet-charge-dassurer-la-formation-des-techniciens-du-ministere-des-finances-du-budget-et-de-leconomie-numerique-mfben-du-secretari/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Burundi_8268431964705099842",
+      "id": "Burundi_6019034986657365195",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -73,16 +73,16 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 105,
       "matched_terms": [
+        "pafen",
         "gfp",
-        "gestion des finances publiques",
-        "pafen"
+        "gestion des finances publiques"
       ],
       "url": "https://pafen.gov.bi/download/tdrs-recrutement-dun-consultant-charge-de-la-realisation-du-chiffrage-costing-de-la-strategie-des-reformes-de-gestion-des-finances-publiques-srgfp/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Burundi_1866981468176243404",
+      "id": "Burundi_478457765186461132",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -90,8 +90,8 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 85,
       "matched_terms": [
-        "pafen",
-        "e-gp"
+        "e-gp",
+        "pafen"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-manifestation-dinteret-pour-le-recrutement-dun-cabinet-charge-de-lelaboration-et-de-la-mise-en-oeuvre-de-la-strategie-de-gestion-du-changement-et-de-communication-da/",
       "deadline": "Active Tender",
