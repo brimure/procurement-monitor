@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29 14:31:56 UTC",
+  "last_updated": "2026-12-30 13:39:31 UTC",
   "total_opportunities": 5,
   "new_this_cycle": 5,
   "tier_counts": {
@@ -9,7 +9,7 @@
   },
   "tenders": [
     {
-      "id": "Burundi_4641999473819054206",
+      "id": "Burundi_2717012025175771619",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -17,19 +17,19 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 265,
       "matched_terms": [
-        "sigf",
-        "pafen",
+        "sigfp",
         "gestion des finances publiques",
-        "système intégré de gestion des finances publiques",
         "gfp",
-        "sigfp"
+        "système intégré de gestion des finances publiques",
+        "pafen",
+        "sigf"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-report-de-la-date-de-depot-des-offres-dans-le-cadre-du-marche-dacquisition-et-mise-en-place-dun-systeme-integre-de-gestion-des-finances-publiques-du-burundi-sigfp_bi-la-nouvelle-date-de/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Malawi_16973775534290796",
+      "id": "Malawi_4759310413339281407",
       "country": "Malawi",
       "region": "Eastern Africa",
       "entity": "Ministry of Finance",
@@ -37,17 +37,17 @@
       "tier": "TIER_1_DIRECT_GRP",
       "score": 175,
       "matched_terms": [
-        "fmis",
-        "ifmis",
         "tsa",
-        "ministry of finance"
+        "ministry of finance",
+        "ifmis",
+        "fmis"
       ],
       "url": "https://www.finance.gov.mw/documents/uploads/2026-08/PFM%20%28Cash%20mgt_PPP_IFMIS%2C%20TSA%29%20Regulations%202023.pdf",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Burundi_4743965145940935886",
+      "id": "Burundi_2247663123061472853",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -57,15 +57,15 @@
       "matched_terms": [
         "pafen",
         "cut",
-        "setic",
-        "ministère des finances"
+        "ministère des finances",
+        "setic"
       ],
       "url": "https://pafen.gov.bi/download/avis-de-manifestation-dinteret-pour-le-recrutement-dun-cabinet-charge-dassurer-la-formation-des-techniciens-du-ministere-des-finances-du-budget-et-de-leconomie-numerique-mfben-du-secretari/",
       "deadline": "Active Tender",
       "days_left": null
     },
     {
-      "id": "Burundi_4959421387659827144",
+      "id": "Burundi_3236455752790216227",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
@@ -82,7 +82,7 @@
       "days_left": null
     },
     {
-      "id": "Burundi_217674931409890482",
+      "id": "Burundi_3824264439341639047",
       "country": "Burundi",
       "region": "Eastern Africa",
       "entity": "PAFEN - Projet Économie Numérique (Burundi)",
